@@ -78,9 +78,3 @@ git pull
 
 Pour un projet individuel, l'enseignant peut accepter des commits directs sur `main` ; suivez sa consigne si elle diffère. Ne publiez pas `db.properties` ni de mot de passe personnel.
 
-## À compléter pour un rendu conforme à toutes les exigences du sujet
-
-- Le sujet demande des DAO séparés par entité ; cette première version regroupe les opérations JDBC dans `LibraryDao` / `LibraryDaoImpl` pour garder le projet de départ compact.
-- Ajouter des tests JUnit 5, en particulier un test de rollback d'emprunt refusé.
-- Compléter les détails de livre (auteur, catégorie, stock), la liste dédiée des retards avec jours de retard et les modifications complètes des livres.
-- Ajouter les commits réguliers et le dépôt GitHub personnel demandé dans le sujet.
