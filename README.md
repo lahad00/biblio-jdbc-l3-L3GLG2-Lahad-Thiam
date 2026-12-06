@@ -76,5 +76,4 @@ git switch main
 git pull
 ```
 
-Pour un projet individuel, l'enseignant peut accepter des commits directs sur `main` ; suivez sa consigne si elle diffère. Ne publiez pas `db.properties` ni de mot de passe personnel.
 
